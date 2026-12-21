@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b24"/>
+      <stop offset="0.6" stop-color="#1a1145"/>
+      <stop offset="1" stop-color="#2a1560"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+    <g id="tree">
+      <polygon points="0,-90 28,-50 14,-50 40,-10 20,-10 50,35 -50,35 -20,-10 -40,-10 -14,-50 -28,-50" fill="#0c2a3a"/>
+      <polygon points="0,-90 14,-66 -14,-66" fill="#e8f4ff"/>
+      <polygon points="-28,-50 28,-50 22,-40 -22,-40" fill="#e8f4ff" opacity="0.85"/>
+      <rect x="-7" y="35" width="14" height="14" fill="#2b1a2e"/>
+    </g>
+  </defs>
+  <style>
+    .fall1{animation:fall 9s linear infinite}
+    .fall2{animation:fall 12s linear infinite}
+    .fall3{animation:fall 16s linear infinite}
+    @keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(430px)}}
+    .tw{animation:tw 2.4s ease-in-out infinite}
+    .tw2{animation:tw 3.1s ease-in-out infinite}
+    .tw3{animation:tw 1.7s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+    .title{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;font-size:46px;fill:#fff}
+    .sub{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:22px;fill:#a9b8ff;letter-spacing:1px}
+  </style>
+
+  <rect width="1200" height="400" fill="url(#sky)"/>
+  <rect width="1200" height="400" fill="url(#glow)"/>
+
+  <!-- stars -->
+  <g fill="#fff">
+    <circle class="tw" cx="80" cy="40" r="1.5"/><circle class="tw2" cx="210" cy="90" r="1.2"/>
+    <circle class="tw3" cx="340" cy="30" r="1.6"/><circle class="tw" cx="520" cy="60" r="1.2"/>
+    <circle class="tw2" cx="690" cy="25" r="1.5"/><circle class="tw3" cx="840" cy="75" r="1.3"/>
+    <circle class="tw" cx="980" cy="35" r="1.6"/><circle class="tw2" cx="1120" cy="85" r="1.2"/>
+  </g>
+
+  <!-- moon -->
+  <circle cx="1060" cy="80" r="34" fill="#dfe6ff" opacity="0.9"/>
+  <circle cx="1075" cy="72" r="30" fill="#1a1145"/>
+
+  <!-- ground -->
+  <path d="M0 340 Q200 315 400 335 T800 330 T1200 335 V400 H0Z" fill="#e8f1ff" opacity="0.95"/>
+  <path d="M0 360 Q300 345 600 360 T1200 355 V400 H0Z" fill="#c9d8f5"/>
+
+  <!-- trees -->
+  <use href="#tree" transform="translate(90,290) scale(1.1)"/>
+  <use href="#tree" transform="translate(200,305) scale(0.8)"/>
+  <use href="#tree" transform="translate(1010,290) scale(1.1)"/>
+  <use href="#tree" transform="translate(1110,305) scale(0.8)"/>
+
+  <!-- string lights -->
+  <path d="M0 18 Q150 60 300 20 T600 22 T900 20 T1200 18" fill="none" stroke="#2b3a6b" stroke-width="2"/>
+  <g>
+    <circle class="tw" cx="75" cy="38" r="5" fill="#ff5d8f" filter="url(#blur)"/>
+    <circle class="tw2" cx="150" cy="48" r="5" fill="#4dd2ff" filter="url(#blur)"/>
+    <circle class="tw3" cx="225" cy="42" r="5" fill="#ffd166" filter="url(#blur)"/>
+    <circle class="tw" cx="375" cy="32" r="5" fill="#b388ff" filter="url(#blur)"/>
+    <circle class="tw2" cx="450" cy="38" r="5" fill="#ff5d8f" filter="url(#blur)"/>
+    <circle class="tw3" cx="525" cy="30" r="5" fill="#4dd2ff" filter="url(#blur)"/>
+    <circle class="tw" cx="675" cy="30" r="5" fill="#ffd166" filter="url(#blur)"/>
+    <circle class="tw2" cx="750" cy="36" r="5" fill="#b388ff" filter="url(#blur)"/>
+    <circle class="tw3" cx="825" cy="30" r="5" fill="#ff5d8f" filter="url(#blur)"/>
+    <circle class="tw" cx="975" cy="34" r="5" fill="#4dd2ff" filter="url(#blur)"/>
+    <circle class="tw2" cx="1050" cy="28" r="5" fill="#ffd166" filter="url(#blur)"/>
+    <circle class="tw3" cx="1125" cy="26" r="5" fill="#b388ff" filter="url(#blur)"/>
+  </g>
+
+  <!-- text -->
+  <text x="600" y="185" text-anchor="middle" class="title">Welcome to Ayush's GitHub Wonderland</text>
+  <text x="600" y="228" text-anchor="middle" class="sub">Building intelligent systems, one commit at a time.</text>
+
+  <!-- snow (heavy) -->
+  <g fill="#fff">
+    <circle class="fall1" cx="30" cy="0" r="2.5" opacity=".9"/><circle class="fall2" cx="95" cy="-80" r="2" opacity=".8"/>
+    <circle class="fall3" cx="160" cy="-160" r="3" opacity=".7"/><circle class="fall1" cx="230" cy="-40" r="2" opacity=".9"/>
+    <circle class="fall2" cx="300" cy="-120" r="2.8" opacity=".8"/><circle class="fall3" cx="370" cy="-10" r="2" opacity=".7"/>
+    <circle class="fall1" cx="440" cy="-200" r="3" opacity=".9"/><circle class="fall2" cx="510" cy="-60" r="2.2" opacity=".8"/>
+    <circle class="fall3" cx="580" cy="-140" r="2.6" opacity=".7"/><circle class="fall1" cx="650" cy="-90" r="2" opacity=".9"/>
+    <circle class="fall2" cx="720" cy="-30" r="3" opacity=".8"/><circle class="fall3" cx="790" cy="-180" r="2.2" opacity=".7"/>
+    <circle class="fall1" cx="860" cy="-110" r="2.6" opacity=".9"/><circle class="fall2" cx="930" cy="-20" r="2" opacity=".8"/>
+    <circle class="fall3" cx="1000" cy="-70" r="3" opacity=".7"/><circle class="fall1" cx="1070" cy="-150" r="2.4" opacity=".9"/>
+    <circle class="fall2" cx="1140" cy="-50" r="2" opacity=".8"/><circle class="fall3" cx="1180" cy="-130" r="2.8" opacity=".7"/>
+    <circle class="fall2" cx="60" cy="-210" r="2.2" opacity=".8"/><circle class="fall1" cx="270" cy="-230" r="2" opacity=".9"/>
+    <circle class="fall3" cx="480" cy="-260" r="2.6" opacity=".7"/><circle class="fall2" cx="690" cy="-240" r="2.2" opacity=".8"/>
+    <circle class="fall1" cx="900" cy="-220" r="2.8" opacity=".9"/><circle class="fall3" cx="1110" cy="-250" r="2" opacity=".7"/>
+  </g>
+</svg>
