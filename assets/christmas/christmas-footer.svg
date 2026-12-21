@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1145"/><stop offset="1" stop-color="#070b24"/>
+    </linearGradient>
+    <filter id="b"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <g id="t"><polygon points="0,-70 22,-38 11,-38 32,-6 16,-6 38,28 -38,28 -16,-6 -32,-6 -11,-38 -22,-38" fill="#0c2a3a"/><polygon points="0,-70 11,-52 -11,-52" fill="#e8f4ff"/></g>
+  </defs>
+  <style>
+    .f{animation:f 10s linear infinite}.f2{animation:f 14s linear infinite}
+    @keyframes f{from{transform:translateY(-10px)}to{transform:translateY(240px)}}
+    .tw{animation:tw 2.2s ease-in-out infinite}.tw2{animation:tw 3s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+    .h{font-family:'Segoe UI',Arial,sans-serif;font-weight:700;font-size:30px;fill:#fff}
+    .p{font-family:'Segoe UI',Arial,sans-serif;font-size:18px;fill:#a9b8ff}
+  </style>
+  <rect width="1200" height="220" fill="url(#g)"/>
+  <path d="M0 185 Q300 170 600 185 T1200 180 V220 H0Z" fill="#e8f1ff"/>
+  <g>
+    <use href="#t" transform="translate(60,160)"/><use href="#t" transform="translate(150,170) scale(.7)"/>
+    <use href="#t" transform="translate(1050,160)"/><use href="#t" transform="translate(1140,170) scale(.7)"/>
+    <use href="#t" transform="translate(330,175) scale(.6)"/><use href="#t" transform="translate(870,175) scale(.6)"/>
+  </g>
+  <g>
+    <circle class="tw" cx="60" cy="130" r="4" fill="#ff5d8f" filter="url(#b)"/>
+    <circle class="tw2" cx="1050" cy="130" r="4" fill="#4dd2ff" filter="url(#b)"/>
+    <circle class="tw" cx="330" cy="150" r="3.5" fill="#ffd166" filter="url(#b)"/>
+    <circle class="tw2" cx="870" cy="150" r="3.5" fill="#b388ff" filter="url(#b)"/>
+  </g>
+  <text x="600" y="80" text-anchor="middle" class="h">Merry Christmas &amp; Happy Coding! 🎅</text>
+  <text x="600" y="115" text-anchor="middle" class="p">Keep building. Keep learning. Keep shipping. ❄️</text>
+  <g fill="#fff">
+    <circle class="f" cx="100" cy="0" r="2"/><circle class="f2" cx="260" cy="-50" r="2.4"/>
+    <circle class="f" cx="420" cy="-20" r="2"/><circle class="f2" cx="600" cy="-80" r="2.6"/>
+    <circle class="f" cx="780" cy="-40" r="2"/><circle class="f2" cx="950" cy="-10" r="2.4"/>
+    <circle class="f" cx="1130" cy="-60" r="2"/>
+  </g>
+</svg>
