@@ -1,13 +1,12 @@
-
 <div align="center">
 
-<img src="assets/christmas/christmas-banner.svg" alt="Welcome to Ayush's GitHub Wonderland – animated snowy Christmas banner" width="100%"/>
+<img src="assets/christmas/snowfall.gif" alt="Ayush's GitHub Wonderland: animated snowy Christmas cabin under the northern lights" width="100%"/>
 
 # Hey, I'm Ayush Tiwari 👋
 
 **Software Engineer | Python Backend | AI Engineer**
 
-<a href="https://github.com/AyushTIW30/AyushTIW30">
+<a href="https://github.com/AyushTIW30">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=A9B8FF&center=true&vCenter=true&width=620&lines=Building+scalable+backend+systems;Shipping+AI-powered+applications;RAG+%C2%B7+APIs+%C2%B7+Intelligent+Search" alt="Typing animation: backend systems, AI applications, RAG and search"/>
 </a>
 
@@ -95,41 +94,52 @@ I build scalable backend systems and AI-powered applications, with a focus on Py
 
 ## 🚀 Featured Projects
 
+<div align="center">
+<a href="https://ai-interview-practice-indol.vercel.app/"><img src="assets/projects/interview.png" alt="AI Interview Simulator project illustration" width="80%"/></a>
+</div>
+
 ### 🎤 AI Interview Simulator
-AI-powered interview preparation platform that generates interview questions and evaluates candidate responses.
+An AI-powered interview preparation platform that generates interview questions and evaluates candidate responses.
 
 **Stack:** FastAPI · React · LiteLLM · Groq · OpenRouter · Neon PostgreSQL
 
 [🔗 Live Demo](https://ai-interview-practice-indol.vercel.app/) · [💻 Source Code](https://github.com/AyushTIW30/AI-Interview-practice)
 
----
+<br/>
+
+<div align="center">
+<a href="https://github.com/ayushtiwari-tmpl/Seekrs_Image_Processing"><img src="assets/projects/seekrs.png" alt="Seekrs document intelligence project illustration" width="80%"/></a>
+</div>
 
 ### 🔍 Seekrs
-AI-powered document intelligence and image extraction system for technical PDFs, pulling out relevant diagrams and visual information.
+AI-powered document intelligence and image extraction system focused on processing technical PDF documents and extracting relevant diagrams and visual information.
 
 **Stack:** Python · Haystack · RAG · PDF Processing · TypeScript · PostgreSQL
 
 [💻 Source Code](https://github.com/ayushtiwari-tmpl/Seekrs_Image_Processing)
 
----
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/projects/reglrs.png" alt="Reglrs RBAC project illustration" width="100%"/>
+
 ### 🔐 Reglrs
-Role-based access control and backend authorization with structured permission management.
+Role-based access control and backend authorization system with structured permission management.
 
 **Stack:** TypeScript · Node.js · PostgreSQL · RBAC
 
-<!-- TODO: add verified repo link -->
 💻 Source: *coming soon*
 
 </td>
 <td width="50%" valign="top">
 
+<img src="assets/projects/fabric-optimizer.png" alt="Fabric Optimizer project illustration" width="100%"/>
+
 ### 🧵 Fabric Optimizer
-Fabric optimization solution designed to reduce material waste through intelligent optimization.
+A fabric optimization solution designed to reduce material waste through intelligent optimization.
 
 **Stack:** Python · Optimization · Data Processing
 
@@ -145,33 +155,19 @@ Fabric optimization solution designed to reduce material waste through intellige
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AyushTIW30&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1030" alt="GitHub stats for AyushTIW30"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushTIW30&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1030" alt="Most used languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AyushTIW30&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B18" alt="GitHub stats for AyushTIW30"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushTIW30&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B18" alt="Most used languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushTIW30&theme=tokyonight&hide_border=true&background=0d1030" alt="Contribution streak"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AyushTIW30&theme=tokyonight&hide_border=true&background=080B18" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushTIW30&theme=tokyo-night&hide_border=true&bg_color=0d1030" alt="Contribution activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AyushTIW30&theme=tokyo-night&hide_border=true&bg_color=080B18" alt="Contribution activity graph"/>
 
-<sub>Stats images not loading? They're live from GitHub; see my <a href="https://github.com/AyushTIW30">profile</a> directly.</sub>
+<sub>Stats not loading? They're fetched live from GitHub, so give it a few seconds or refresh.</sub>
 
 </div>
 
 ---
 
 <div align="center">
-<img src="assets/christmas/christmas-footer.svg" alt="Merry Christmas and Happy Coding – snowy forest footer" width="100%"/>
+<img src="assets/christmas/christmas-footer.png" alt="Merry Christmas and Happy Coding: snowy forest with glowing lights" width="100%"/>
 </div>
-<!--
-**AyushTIW30/AyushTIW30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
